@@ -19,8 +19,8 @@ st.write(
 # Load the trained model and feature columns
 @st.cache_resource
 def load_assets():
-    model = joblib.load('data/model.joblib')
-    columns = joblib.load('data/model_columns.joblib')
+    model = joblib.load('model.joblib')
+    columns = joblib.load('model_columns.joblib')
     return model, columns
 
 
